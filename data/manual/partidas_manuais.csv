@@ -1,0 +1,72 @@
+competicao,data,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,tecnico_mandante,tecnico_visitante,fase,fonte_url
+br-serie-a,2026-12-02,club:athleticopr,club:saopaulo,1,1,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:bahia,club:atleticomg,2,1,,,,,Rodada 38,https://www.titlemath.com/pt/brasileirao/2026/matchdays/38
+br-serie-a,2026-12-02,club:bragantino,club:fluminense,2,1,,,,,Rodada 38,https://www.titlemath.com/pt/brasileirao/2026/matchdays/38
+br-serie-a,2026-12-02,club:cruzeiro,club:internacional,3,2,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:flamengo,club:chapecoense|SC,0,0,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:gremio,club:mirassol|SP,1,0,,,,Rafael Guanaes,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:palmeiras,club:coritiba,1,1,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:remo|PA,club:corinthians,0,3,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:santos,club:botafogorj,4,0,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-12-02,club:vasco,club:vitoria,3,0,,,,,Rodada 38,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-29,club:atleticomg,club:vasco,0,2,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-29,club:corinthians,club:gremio,3,1,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-29,club:internacional,club:bragantino,1,0,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-29,club:mirassol|SP,club:athleticopr,3,0,,,Rafael Guanaes,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-29,club:coritiba,club:flamengo,2,2,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-29,club:vitoria,club:santos,2,3,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-28,club:botafogorj,club:bahia,1,2,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-27,club:fluminense,club:cruzeiro,0,1,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-26,club:saopaulo,club:remo|PA,3,1,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-24,club:chapecoense|SC,club:palmeiras,3,0,,,,,Rodada 37,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-25,club:atleticomg,club:corinthians,1,1,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-23,club:santos,club:gremio,0,2,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-23,club:botafogorj,club:saopaulo,1,1,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-23,club:internacional,club:vitoria,2,5,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-22,club:bragantino,club:vasco,1,0,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-22,club:fluminense,club:mirassol|SP,1,0,,,,Rafael Guanaes,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-22,club:athleticopr,club:remo|PA,4,2,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-21,club:chapecoense|SC,club:cruzeiro,1,2,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-21,club:bahia,club:coritiba,0,1,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-21,club:palmeiras,club:flamengo,1,1,,,,,Rodada 36,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-19,club:saopaulo,club:fluminense,0,1,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-19,club:vasco,club:internacional,2,1,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-19,club:vitoria,club:bragantino,2,1,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-18,club:corinthians,club:botafogorj,4,0,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-18,club:gremio,club:bahia,0,0,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-18,club:cruzeiro,club:palmeiras,2,1,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-18,club:flamengo,club:athleticopr,2,1,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-18,club:remo|PA,club:chapecoense|SC,2,0,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-18,club:coritiba,club:santos,0,1,,,,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-14,club:mirassol|SP,club:atleticomg,0,0,,,Rafael Guanaes,,Rodada 35,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-06,club:vitoria,club:fluminense,0,3,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-05,club:cruzeiro,club:bahia,3,2,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-05,club:palmeiras,club:remo|PA,6,1,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-04,club:botafogorj,club:atleticomg,1,0,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-04,club:saopaulo,club:corinthians,0,0,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-04,club:athleticopr,club:vasco,1,3,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-04,club:flamengo,club:gremio,3,1,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-03,club:internacional,club:coritiba,1,0,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-03,club:chapecoense|SC,club:mirassol|SP,1,2,,,,Rafael Guanaes,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-02,club:bragantino,club:santos,2,1,,,,,Rodada 34,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-31,club:coritiba,club:vitoria,2,0,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-30,club:corinthians,club:mirassol|SP,2,0,,,,Rafael Guanaes,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-29,club:gremio,club:athleticopr,2,0,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-29,club:vasco,club:flamengo,1,4,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-29,club:atleticomg,club:cruzeiro,0,1,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-28,club:bahia,club:saopaulo,3,2,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-28,club:remo|PA,club:botafogorj,2,1,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-28,club:bragantino,club:chapecoense|SC,3,0,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-28,club:fluminense,club:internacional,2,1,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-28,club:santos,club:palmeiras,0,0,,,,,Rodada 33,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-26,club:flamengo,club:atleticomg,3,2,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-26,club:coritiba,club:gremio,0,1,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:santos,club:bahia,1,1,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:chapecoense|SC,club:fluminense,2,1,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:palmeiras,club:bragantino,2,0,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:vasco,club:corinthians,3,2,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:internacional,club:botafogorj,3,0,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:mirassol|SP,club:saopaulo,1,1,,,Rafael Guanaes,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-24,club:vitoria,club:athleticopr,1,1,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-10-23,club:cruzeiro,club:remo|PA,1,0,,,,,Rodada 32,https://valorfinal.com.br/brasileirao/resultados
+br-serie-a,2026-11-14,club:chapecoense|SC,club:vasco,0,2,,,,,Rodada 21,https://valorfinal.com.br/brasileirao/resultados

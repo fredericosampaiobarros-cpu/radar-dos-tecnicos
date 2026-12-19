@@ -1,0 +1,71 @@
+alias,nome_alias,canonico,nome_canonico,lados_de_partida,motivo
+club:abcfc|RN,ABC FC,club:abc|RN,Abc,2,ABC com duas grafias
+club:amazonassaf|AM,Amazonas Saf,club:amazonasfc|AM,Amazonas Fc,2,Amazonas FC (SAF)
+club:americafcsaf|MG,América Fc Saf / MG,club:americamg,America-MG,14,América-MG (SAF)
+club:americafcsaf|RN,America F.c. Saf / RN,club:americarn,América-RN,7,América-RN (SAF)
+club:americasaf|MG,America Saf,club:americamg,America-MG,2,América-MG (SAF)
+club:argentinosjuniors,Argentinos Juniors,club:argentinosjrs,Argentinos JRS,8,Argentinos Juniors com duas grafias
+club:athletico,Athletico,club:athleticopr,Athletico-PR,16,Athletico (Libertadores) = Athletico-PR
+club:athleticsaf|MG,Athletic Saf,club:athleticclub|MG,Athletic Club,5,Athletic Club (SAF)
+club:atleticodealagoinhas|BA,Atlético de Alagoinhas,club:atleticoba,Atlético-BA,1,Atlético de Alagoinhas = Atlético-BA
+club:atleticogoianiensesaf|GO,Atlético Goianiense Saf,club:atleticogo,Atletico-GO,9,Atlético-GO (SAF)
+club:atleticopr,Atlético-PR,club:athleticopr,Athletico-PR,28,Atlético-PR é o nome anterior do Athletico-PR
+club:atlheticcesaf|MG,Atlhetic Ce Saf,club:athleticclub|MG,Athletic Club,1,Athletic Club (grafia com erro na súmula)
+club:barcelonaequ,Barcelona-EQU,club:barcelonasc,Barcelona SC,30,Barcelona SC (Equador) com duas grafias
+club:boavistasaf|RJ,Boavista Saf,club:boavistasc,Boavista SC,2,Boavista-RJ com três grafias
+club:boavista|RJ,Boavista,club:boavistasc,Boavista SC,11,Boavista-RJ com três grafias
+club:botafogo,Botafogo,club:botafogorj,Botafogo-RJ,10,Botafogo (Libertadores 2017) = Botafogo-RJ
+club:botafogopbsaf|PB,Botafogo Pb Saf,club:botafogopb,Botafogo-PB,3,Botafogo-PB (SAF)
+club:caracas,Caracas,club:caracasfc,Caracas FC,6,Caracas FC com duas grafias
+club:cariverplate,CA River Plate,club:riverplateuru,River Plate-URU,9,River Plate (Uruguai) na Sul-Americana
+club:ceilandiasaf|DF,Ceilândia Saf,club:ceilandia|DF,Ceilândia,1,Ceilândia (SAF)
+club:confiancasaf|SE,Confiança S.A.F.,club:confianca|SE,Confiança,4,Confiança (SAF)
+club:csa,CSA,club:csa|AL,Csa / AL,38,CSA com duas grafias
+club:delfin,Delfín,club:delfinsc,Delfin SC,8,Delfín (Equador) com três grafias
+club:delfinequ,Delfín-EQU,club:delfinsc,Delfin SC,6,Delfín (Equador) com três grafias
+club:deportivobinacional,Deportivo Binacional,club:binacional,Binacional,1,Binacional (Peru) com duas grafias
+club:deportivotachira,Deportivo Táchira,club:deportivotachirafc,Deportivo Tachira FC,14,Deportivo Táchira com duas grafias
+club:desportiva|ES,Desportiva,club:desportivaferroviaria|ES,Desportiva Ferroviária,1,Desportiva Ferroviária com duas grafias
+club:estudiantes,Estudiantes,club:estudianteslp,Estudiantes L.P.,14,Estudiantes de La Plata com duas grafias
+club:estudiantesdemerida,Estudiantes de Mérida,club:estudiantesdemeridafc,Estudiantes de Merida FC,6,Estudiantes de Mérida com duas grafias
+club:figueirensefutebolclubesaf|SC,Figueirense Futebol Clube S.a.f,club:figueirense|SC,Figueirense,2,Figueirense (SAF)
+club:fortalezaecsaf|CE,Fortaleza Ec Saf,club:fortaleza,Fortaleza,2,Fortaleza (SAF)
+club:gremionovorizontinosaf|SP,Gremio Novorizontino - Saf,club:novorizontino|SP,Novorizontino,7,Novorizontino (SAF)
+club:guaranipar,Guaraní (PAR),club:clubguarani,Club Guarani,16,Guaraní (Paraguai) com duas grafias
+club:guaranydesobral|CE,Guarany de Sobral,club:guarany|CE,Guarany / CE,1,Guarany de Sobral com duas grafias
+club:guaranyfc|RS,Guarany FC,club:guaranydebage,Guarany de Bagé,2,Guarany de Bagé com três grafias
+club:guarany|RS,Guarany / RS,club:guaranydebage,Guarany de Bagé,2,Guarany de Bagé com três grafias
+club:ivinhemafutebolclube|MS,Ivinhema Futebol Clube,club:ivinhema|MS,Ivinhema,2,Ivinhema com duas grafias
+club:juniordebarranquilla,Junior de Barranquilla,club:junior,Junior,24,Junior de Barranquilla com duas grafias
+club:lagartofc|SE,Lagarto F.c.,club:lagarto|SE,Lagarto,1,Lagarto com duas grafias
+club:laguaira,La Guaira,club:deportivolaguaira,Deportivo La Guaira,6,Deportivo La Guaira com duas grafias
+club:ldu,LDU,club:ldudequito,LDU de Quito,30,LDU = LDU de Quito
+club:leaodovalecianortefutebolclubesaf|PR,Leao do Vale - Cianorte Futebol Clube Saf,club:cianorte|PR,Cianorte,1,Cianorte (Leão do Vale)
+club:leaodovalecianorte|PR,Leão do Vale - Cianorte,club:cianorte|PR,Cianorte,1,Cianorte (Leão do Vale)
+club:libertad,Libertad,club:libertadasuncion,Libertad Asuncion,22,Libertad (Paraguai) com três grafias
+club:libertadpar,Libertad-PAR,club:libertadasuncion,Libertad Asuncion,10,Libertad (Paraguai) com três grafias
+club:londrinasaf|PR,Londrina SAF,club:londrina|PR,Londrina,3,Londrina (SAF)
+club:maringafcsaf|PR,Maringá FC SAF,club:maringafutebolclubesaf|PR,Maringá Futebol Clube S.a.f.,3,Maringá FC com duas grafias
+club:melgar,Melgar,club:fbcmelgar,FBC Melgar,18,Melgar (Peru) com duas grafias
+club:monagas,Monagas,club:monagassc,Monagas SC,6,Monagas (Venezuela) com duas grafias
+club:nacionalam,Nacional-AM,club:clubnacional,Club Nacional,32,Base pública da Libertadores atribuía o Nacional (URU) ao Nacional do Amazonas
+club:nacionaluru,Nacional-URU,club:clubnacional,Club Nacional,16,Nacional (Uruguai) com dois nomes entre fontes
+club:novaiguacusaf|RJ,Nova Iguaçu Saf,club:novaiguacu|RJ,Nova Iguaçu,3,Nova Iguaçu (SAF)
+club:novaveneciafcsaf|ES,Nova Venecia F. C. - Saf,club:novaveneciafc|ES,Nova Venecia F. C.,1,Nova Venécia (SAF)
+club:olimpiapar,Olimpia-PAR,club:olimpia,Olimpia,30,Olimpia (Paraguai) com duas grafias
+club:operarioceov|MT,Operário Ceov,club:ceovoperario|MT,Ceov Operário,1,Ceov Operário com duas grafias
+club:palmasltda|TO,Palmas Ltda,club:palmas|TO,Palmas,2,Palmas com duas grafias
+club:penarol|AM,Penarol / AM,club:penarol,Penarol,30,Base pública da Libertadores atribuía o Peñarol (URU) ao Penarol do Amazonas
+club:portuguesa,Portuguesa,club:portuguesa|SP,Portuguesa / SP,26,Portuguesa (Paulista) = Portuguesa-SP
+club:portuguesasaf|SP,Portuguesa Saf,club:portuguesa|SP,Portuguesa / SP,3,Portuguesa-SP (SAF)
+club:realgarcilaso,Real Garcilaso,club:deportivogarcilaso,Deportivo Garcilaso,6,Real Garcilaso passou a se chamar Deportivo Garcilaso
+club:realnoroestefc|ES,Real Noroeste F. C.,club:realnoroestecapixabafc|ES,Real Noroeste Capixaba F. C.,2,Real Noroeste com duas grafias
+club:riobrancoacsaf|ES,Rio Branco A. C. Saf,club:riobranco|ES,Rio Branco / ES,2,Rio Branco AC (ES) (SAF)
+club:santacruzdenatal|RN,Santa Cruz de Natal,club:santacruz|RN,Santa Cruz / RN,1,Santa Cruz de Natal com duas grafias
+club:santafe,Santa Fe,club:indsantafe,Ind. Santa Fe,7,Independiente Santa Fe (Colômbia) com duas grafias
+club:saobernardo|SP,Sao Bernardo,club:saobernardofc|SP,Sao Bernardo Fc,3,São Bernardo FC com duas grafias
+club:sportrecife|PE,Sport Recife,club:sport|PE,Sport,3,Sport Recife = Sport
+club:uberlandiasaf|MG,Uberlândia Saf,club:uberlandia,Uberlandia,2,Uberlândia com três grafias
+club:uberlandia|MG,Uberlândia / MG,club:uberlandia,Uberlandia,3,Uberlândia com três grafias
+club:universitarioper,Universitario-PER,club:universitario,Universitario,6,Universitario (Peru) com duas grafias
+club:zamora,Zamora,club:zamorafc,Zamora FC,12,Zamora (Venezuela) com duas grafias

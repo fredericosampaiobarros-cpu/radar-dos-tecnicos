@@ -1,0 +1,19 @@
+{
+ "extraido_de": "index.html publicado em 21/10/2026 (versão radar-multicompetition-3.0)",
+ "built_at_original": "2026-10-21T14:22:41.511346+00:00",
+ "latest_original": "2026-10-19",
+ "partidas": 8181,
+ "audit_original": {
+  "api_years": [
+   2022,
+   2023,
+   2024
+  ],
+  "api_coaches_sampled": true,
+  "missing_coach_sides": 5467,
+  "api_records_merged": 1457,
+  "quarantined_api_records": 49,
+  "identity_conflicts_for_review": 1,
+  "scope": "All collected competitions; incomplete coaching attribution and career coverage. Results score restricted to Serie A."
+ }
+}

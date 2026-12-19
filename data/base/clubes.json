@@ -1,0 +1,1954 @@
+{
+ "club:fluminense": {
+  "name": "Fluminense / RJ",
+  "uf": "RJ"
+ },
+ "club:santos": {
+  "name": "Santos",
+  "uf": "SP"
+ },
+ "club:palmeiras": {
+  "name": "Palmeiras",
+  "uf": "SP"
+ },
+ "club:ceara": {
+  "name": "Ceara",
+  "uf": "CE"
+ },
+ "club:atleticogo": {
+  "name": "Atletico-GO",
+  "uf": "GO"
+ },
+ "club:flamengo": {
+  "name": "Flamengo",
+  "uf": "RJ"
+ },
+ "club:atleticomg": {
+  "name": "Atletico-MG",
+  "uf": "MG"
+ },
+ "club:internacional": {
+  "name": "Internacional / RS",
+  "uf": "RS"
+ },
+ "club:saopaulo": {
+  "name": "Sao Paulo",
+  "uf": "SP"
+ },
+ "club:athleticopr": {
+  "name": "Athletico-PR",
+  "uf": "PR"
+ },
+ "club:botafogorj": {
+  "name": "Botafogo-RJ",
+  "uf": "RJ"
+ },
+ "club:corinthians": {
+  "name": "Corinthians",
+  "uf": "SP"
+ },
+ "club:fortaleza": {
+  "name": "Fortaleza",
+  "uf": "CE"
+ },
+ "club:cuiaba": {
+  "name": "Cuiaba",
+  "uf": "MT"
+ },
+ "club:avai": {
+  "name": "Avai",
+  "uf": "SC"
+ },
+ "club:americamg": {
+  "name": "America-MG",
+  "uf": "MG"
+ },
+ "club:coritiba": {
+  "name": "Coritiba",
+  "uf": "PR"
+ },
+ "club:goias": {
+  "name": "Goias",
+  "uf": "GO"
+ },
+ "club:juventude": {
+  "name": "Juventude / RS",
+  "uf": "RS"
+ },
+ "club:bragantino": {
+  "name": "Bragantino / SP",
+  "uf": "SP"
+ },
+ "club:bahia": {
+  "name": "Bahia",
+  "uf": "BA"
+ },
+ "club:vasco": {
+  "name": "Vasco",
+  "uf": "RJ"
+ },
+ "club:cruzeiro": {
+  "name": "Cruzeiro",
+  "uf": "MG"
+ },
+ "club:gremio": {
+  "name": "Gremio",
+  "uf": "RS"
+ },
+ "club:criciuma": {
+  "name": "Criciuma",
+  "uf": "SC"
+ },
+ "club:vitoria": {
+  "name": "Vitoria",
+  "uf": "BA"
+ },
+ "club:sport|PE": {
+  "name": "Sport",
+  "uf": "PE"
+ },
+ "club:santacruz|PE": {
+  "name": "Santa Cruz / PE",
+  "uf": "PE"
+ },
+ "club:figueirense|SC": {
+  "name": "Figueirense",
+  "uf": "SC"
+ },
+ "club:pontepreta|SP": {
+  "name": "Ponte Preta",
+  "uf": "SP"
+ },
+ "club:chapecoense|SC": {
+  "name": "Chapecoense",
+  "uf": "SC"
+ },
+ "club:parana|PR": {
+  "name": "Parana",
+  "uf": "PR"
+ },
+ "club:csa": {
+  "name": "CSA",
+  "uf": null
+ },
+ "club:mirassol|SP": {
+  "name": "Mirassol",
+  "uf": "SP"
+ },
+ "club:remo|PA": {
+  "name": "Remo",
+  "uf": "PA"
+ },
+ "club:goianesia|GO": {
+  "name": "Goianesia",
+  "uf": "GO"
+ },
+ "club:abc|RN": {
+  "name": "Abc",
+  "uf": "RN"
+ },
+ "club:imperatriz|MA": {
+  "name": "Imperatriz",
+  "uf": "MA"
+ },
+ "club:linense|SP": {
+  "name": "Linense",
+  "uf": "SP"
+ },
+ "club:botafogopb": {
+  "name": "Botafogo-PB",
+  "uf": "PB"
+ },
+ "club:parauapebas|PA": {
+  "name": "Parauapebas",
+  "uf": "PA"
+ },
+ "club:londrina|PR": {
+  "name": "Londrina",
+  "uf": "PR"
+ },
+ "club:riobranco|ES": {
+  "name": "Rio Branco / ES",
+  "uf": "ES"
+ },
+ "club:confianca|SE": {
+  "name": "Confiança",
+  "uf": "SE"
+ },
+ "club:globo|RN": {
+  "name": "Globo",
+  "uf": "RN"
+ },
+ "club:brasil|RS": {
+  "name": "Brasil",
+  "uf": "RS"
+ },
+ "club:atleticopr": {
+  "name": "Atlético-PR",
+  "uf": "PR"
+ },
+ "club:vitoriadaconquista|BA": {
+  "name": "Vitória da Conquista",
+  "uf": "BA"
+ },
+ "club:nautico|PE": {
+  "name": "Náutico / PE",
+  "uf": "PE"
+ },
+ "club:ferroviaria|SP": {
+  "name": "Ferroviária",
+  "uf": "SP"
+ },
+ "club:salgueiro|PE": {
+  "name": "Salgueiro",
+  "uf": "PE"
+ },
+ "club:ypiranga|RS": {
+  "name": "Ypiranga / RS",
+  "uf": "RS"
+ },
+ "club:coruripe|AL": {
+  "name": "Coruripe",
+  "uf": "AL"
+ },
+ "club:resende|RJ": {
+  "name": "Resende",
+  "uf": "RJ"
+ },
+ "club:internacional|SC": {
+  "name": "Internacional / SC",
+  "uf": "SC"
+ },
+ "club:sampaiocorrea|MA": {
+  "name": "Sampaio Correa / MA",
+  "uf": "MA"
+ },
+ "club:tocantinopolis|TO": {
+  "name": "Tocantinópolis",
+  "uf": "TO"
+ },
+ "club:estanciano|SE": {
+  "name": "Estanciano",
+  "uf": "SE"
+ },
+ "club:ivinhema|MS": {
+  "name": "Ivinhema",
+  "uf": "MS"
+ },
+ "club:crb|AL": {
+  "name": "Crb",
+  "uf": "AL"
+ },
+ "club:princesadosolimoes|AM": {
+  "name": "Princesa do Solimões",
+  "uf": "AM"
+ },
+ "club:tombense|MG": {
+  "name": "Tombense",
+  "uf": "MG"
+ },
+ "club:aparecidense|GO": {
+  "name": "Aparecidense",
+  "uf": "GO"
+ },
+ "club:juazeirense|BA": {
+  "name": "Juazeirense",
+  "uf": "BA"
+ },
+ "club:genus|RO": {
+  "name": "Genus",
+  "uf": "RO"
+ },
+ "club:asa|AL": {
+  "name": "Asa",
+  "uf": "AL"
+ },
+ "club:river|PI": {
+  "name": "Ríver",
+  "uf": "PI"
+ },
+ "club:caldense|MG": {
+  "name": "Caldense",
+  "uf": "MG"
+ },
+ "club:operariopr": {
+  "name": "Operario-PR",
+  "uf": "PR"
+ },
+ "club:parnahyba|PI": {
+  "name": "Parnahyba",
+  "uf": "PI"
+ },
+ "club:portuguesa|SP": {
+  "name": "Portuguesa / SP",
+  "uf": "SP"
+ },
+ "club:nautico|RR": {
+  "name": "Nautico / RR",
+  "uf": "RR"
+ },
+ "club:guarany|CE": {
+  "name": "Guarany / CE",
+  "uf": "CE"
+ },
+ "club:lajeadense|RS": {
+  "name": "Lajeadense",
+  "uf": "RS"
+ },
+ "club:brasilia|DF": {
+  "name": "Brasília",
+  "uf": "DF"
+ },
+ "club:redbullbrasil|SP": {
+  "name": "Red Bull Brasil",
+  "uf": "SP"
+ },
+ "club:campinense|PB": {
+  "name": "Campinense",
+  "uf": "PB"
+ },
+ "club:galvez|AC": {
+  "name": "Galvez",
+  "uf": "AC"
+ },
+ "club:riobranco|AC": {
+  "name": "Rio Branco / AC",
+  "uf": "AC"
+ },
+ "club:comercial|MS": {
+  "name": "Comercial",
+  "uf": "MS"
+ },
+ "club:joinville|SC": {
+  "name": "Joinville",
+  "uf": "SC"
+ },
+ "club:dombosco|MT": {
+  "name": "Dom Bosco",
+  "uf": "MT"
+ },
+ "club:nacionalam": {
+  "name": "Nacional-AM",
+  "uf": "AM"
+ },
+ "club:santosap": {
+  "name": "Santos-AP",
+  "uf": "AP"
+ },
+ "club:operariomt": {
+  "name": "Operário-MT",
+  "uf": "MT"
+ },
+ "club:independente|PA": {
+  "name": "Independente / PA",
+  "uf": "PA"
+ },
+ "club:paysandu|PA": {
+  "name": "Paysandu",
+  "uf": "PA"
+ },
+ "club:gama|DF": {
+  "name": "Gama",
+  "uf": "DF"
+ },
+ "club:americarn": {
+  "name": "América-RN",
+  "uf": "RN"
+ },
+ "club:sfrancisco|PA": {
+  "name": "S.francisco",
+  "uf": "PA"
+ },
+ "club:altos|PI": {
+  "name": "Altos",
+  "uf": "PI"
+ },
+ "club:rondoniense|RO": {
+  "name": "Rondoniense",
+  "uf": "RO"
+ },
+ "club:saoraimundo|RR": {
+  "name": "São Raimundo / RR",
+  "uf": "RR"
+ },
+ "club:boa|MG": {
+  "name": "Boa",
+  "uf": "MG"
+ },
+ "club:csa|AL": {
+  "name": "Csa / AL",
+  "uf": "AL"
+ },
+ "club:atleticoac": {
+  "name": "Atlético-AC",
+  "uf": "AC"
+ },
+ "club:luziania|DF": {
+  "name": "Luziânia",
+  "uf": "DF"
+ },
+ "club:murici|AL": {
+  "name": "Murici",
+  "uf": "AL"
+ },
+ "club:saobento|SP": {
+  "name": "São Bento",
+  "uf": "SP"
+ },
+ "club:pstc|PR": {
+  "name": "Pstc",
+  "uf": "PR"
+ },
+ "club:audax|SP": {
+  "name": "Audax",
+  "uf": "SP"
+ },
+ "club:7desetembro|MS": {
+  "name": "7 de Setembro",
+  "uf": "MS"
+ },
+ "club:gurupi|TO": {
+  "name": "Gurupi",
+  "uf": "TO"
+ },
+ "club:saojose|RS": {
+  "name": "São José",
+  "uf": "RS"
+ },
+ "club:motoclub|MA": {
+  "name": "Moto Club",
+  "uf": "MA"
+ },
+ "club:desportiva|ES": {
+  "name": "Desportiva",
+  "uf": "ES"
+ },
+ "club:boavista|RJ": {
+  "name": "Boavista",
+  "uf": "RJ"
+ },
+ "club:friburguense|RJ": {
+  "name": "Friburguense",
+  "uf": "RJ"
+ },
+ "club:oeste|SP": {
+  "name": "Oeste",
+  "uf": "SP"
+ },
+ "club:urt|MG": {
+  "name": "Urt",
+  "uf": "MG"
+ },
+ "club:luverdense|MT": {
+  "name": "Luverdense",
+  "uf": "MT"
+ },
+ "club:anapolis|GO": {
+  "name": "Anápolis",
+  "uf": "GO"
+ },
+ "club:ceilandia|DF": {
+  "name": "Ceilândia",
+  "uf": "DF"
+ },
+ "club:uniclinic|CE": {
+  "name": "Uniclinic",
+  "uf": "CE"
+ },
+ "club:saoraimundo|PA": {
+  "name": "São Raimundo / PA",
+  "uf": "PA"
+ },
+ "club:guarani|CE": {
+  "name": "Guarani / CE",
+  "uf": "CE"
+ },
+ "club:voltaredonda|RJ": {
+  "name": "Volta Redonda",
+  "uf": "RJ"
+ },
+ "club:itabaiana|SE": {
+  "name": "Itabaiana",
+  "uf": "SE"
+ },
+ "club:sinop|MT": {
+  "name": "Sinop",
+  "uf": "MT"
+ },
+ "club:brusque|SC": {
+  "name": "Brusque",
+  "uf": "SC"
+ },
+ "club:santoandre|SP": {
+  "name": "Santo André",
+  "uf": "SP"
+ },
+ "club:sergipe|SE": {
+  "name": "Sergipe",
+  "uf": "SE"
+ },
+ "club:fastclube|AM": {
+  "name": "Fast Clube",
+  "uf": "AM"
+ },
+ "club:vilanova|GO": {
+  "name": "Vila Nova",
+  "uf": "GO"
+ },
+ "club:caxias|RS": {
+  "name": "Caxias",
+  "uf": "RS"
+ },
+ "club:interporto|TO": {
+  "name": "Interporto",
+  "uf": "TO"
+ },
+ "club:floresta|CE": {
+  "name": "Floresta",
+  "uf": "CE"
+ },
+ "club:cordino|MA": {
+  "name": "Cordino",
+  "uf": "MA"
+ },
+ "club:treze|PB": {
+  "name": "Treze",
+  "uf": "PB"
+ },
+ "club:madureira|RJ": {
+  "name": "Madureira",
+  "uf": "RJ"
+ },
+ "club:fluminensedefeira|BA": {
+  "name": "Fluminense de Feira",
+  "uf": "BA"
+ },
+ "club:novaiguacu|RJ": {
+  "name": "Nova Iguaçu",
+  "uf": "RJ"
+ },
+ "club:tubarao|SC": {
+  "name": "Tubarão",
+  "uf": "SC"
+ },
+ "club:americadenatal|RN": {
+  "name": "América de Natal",
+  "uf": "RN"
+ },
+ "club:aimore|RS": {
+  "name": "Aimoré",
+  "uf": "RS"
+ },
+ "club:realdesportivo|RO": {
+  "name": "Real Desportivo",
+  "uf": "RO"
+ },
+ "club:uberlandia|MG": {
+  "name": "Uberlândia / MG",
+  "uf": "MG"
+ },
+ "club:ituano|SP": {
+  "name": "Ituano",
+  "uf": "SP"
+ },
+ "club:novo|MS": {
+  "name": "Novo",
+  "uf": "MS"
+ },
+ "club:novohamburgo|RS": {
+  "name": "Novo Hamburgo",
+  "uf": "RS"
+ },
+ "club:brasiliense|DF": {
+  "name": "Brasiliense",
+  "uf": "DF"
+ },
+ "club:interdelimeira|SP": {
+  "name": "Inter de Limeira",
+  "uf": "SP"
+ },
+ "club:atleticoes": {
+  "name": "Atletico-ES",
+  "uf": "ES"
+ },
+ "club:cianorte|PR": {
+  "name": "Cianorte",
+  "uf": "PR"
+ },
+ "club:corumbaense|MS": {
+  "name": "Corumbaense",
+  "uf": "MS"
+ },
+ "club:saocaetano|SP": {
+  "name": "São Caetano",
+  "uf": "SP"
+ },
+ "club:uniaoderondonopolis|MT": {
+  "name": "União de Rondonópolis",
+  "uf": "MT"
+ },
+ "club:ferroviario|CE": {
+  "name": "Ferroviário",
+  "uf": "CE"
+ },
+ "club:manaus|AM": {
+  "name": "Manaus",
+  "uf": "AM"
+ },
+ "club:santacruz|RN": {
+  "name": "Santa Cruz / RN",
+  "uf": "RN"
+ },
+ "club:tupi|MG": {
+  "name": "Tupi",
+  "uf": "MG"
+ },
+ "club:atleticocearense|CE": {
+  "name": "Atlético Cearense",
+  "uf": "CE"
+ },
+ "club:votuporanguense|SP": {
+  "name": "Votuporanguense",
+  "uf": "SP"
+ },
+ "club:mixto|MT": {
+  "name": "Mixto",
+  "uf": "MT"
+ },
+ "club:fozdoiguacu|PR": {
+  "name": "Foz do Iguaçu",
+  "uf": "PR"
+ },
+ "club:sobradinho|DF": {
+  "name": "Sobradinho",
+  "uf": "DF"
+ },
+ "club:palmas|TO": {
+  "name": "Palmas",
+  "uf": "TO"
+ },
+ "club:central|PE": {
+  "name": "Central",
+  "uf": "PE"
+ },
+ "club:americano|RJ": {
+  "name": "Americano",
+  "uf": "RJ"
+ },
+ "club:avenida|RS": {
+  "name": "Avenida",
+  "uf": "RS"
+ },
+ "club:guarani|SP": {
+  "name": "Guarani / SP",
+  "uf": "SP"
+ },
+ "club:serra|ES": {
+  "name": "Serra",
+  "uf": "ES"
+ },
+ "club:ypiranga|AP": {
+  "name": "Ypiranga / AP",
+  "uf": "AP"
+ },
+ "club:operarioms": {
+  "name": "Operario-MS",
+  "uf": "MS"
+ },
+ "club:bragantino|PA": {
+  "name": "Bragantino / PA",
+  "uf": "PA"
+ },
+ "club:vilhenense|RO": {
+  "name": "Vilhenense",
+  "uf": "RO"
+ },
+ "club:saoluiz|RS": {
+  "name": "São Luiz",
+  "uf": "RS"
+ },
+ "club:aquidauanense|MS": {
+  "name": "Aquidauanense",
+  "uf": "MS"
+ },
+ "club:barbalha|CE": {
+  "name": "Barbalha",
+  "uf": "CE"
+ },
+ "club:xvdepiracicaba|SP": {
+  "name": "Xv de Piracicaba",
+  "uf": "SP"
+ },
+ "club:palmasltda|TO": {
+  "name": "Palmas Ltda",
+  "uf": "TO"
+ },
+ "club:bahiadefeira|BA": {
+  "name": "Bahia de Feira",
+  "uf": "BA"
+ },
+ "club:novorizontino|SP": {
+  "name": "Novorizontino",
+  "uf": "SP"
+ },
+ "club:vitoriafc|ES": {
+  "name": "Vitoria F. C.",
+  "uf": "ES"
+ },
+ "club:uniao|MT": {
+  "name": "União",
+  "uf": "MT"
+ },
+ "club:freipaulistano|SE": {
+  "name": "Frei Paulistano",
+  "uf": "SE"
+ },
+ "club:atleticoba": {
+  "name": "Atlético-BA",
+  "uf": "BA"
+ },
+ "club:caucaia|CE": {
+  "name": "Caucaia",
+  "uf": "CE"
+ },
+ "club:bangu|RJ": {
+  "name": "Bangu",
+  "uf": "RJ"
+ },
+ "club:aguianegra|MS": {
+  "name": "Águia Negra",
+  "uf": "MS"
+ },
+ "club:toledo|PR": {
+  "name": "Toledo",
+  "uf": "PR"
+ },
+ "club:afogados|PE": {
+  "name": "Afogados",
+  "uf": "PE"
+ },
+ "club:lagarto|SE": {
+  "name": "Lagarto",
+  "uf": "SE"
+ },
+ "club:4dejulho|PI": {
+  "name": "4 de Julho",
+  "uf": "PI"
+ },
+ "club:realbrasilia|DF": {
+  "name": "Real Brasília",
+  "uf": "DF"
+ },
+ "club:esportivo|RS": {
+  "name": "Esportivo",
+  "uf": "RS"
+ },
+ "club:juventude|MA": {
+  "name": "Juventude / MA",
+  "uf": "MA"
+ },
+ "club:picos|PI": {
+  "name": "Picos",
+  "uf": "PI"
+ },
+ "club:novamutum|MT": {
+  "name": "Nova Mutum",
+  "uf": "MT"
+ },
+ "club:retro|PE": {
+  "name": "Retrô",
+  "uf": "PE"
+ },
+ "club:riobrancovn|ES": {
+  "name": "Rio Branco - VN",
+  "uf": "ES"
+ },
+ "club:guaranydesobral|CE": {
+  "name": "Guarany de Sobral",
+  "uf": "CE"
+ },
+ "club:castanhal|PA": {
+  "name": "Castanhal",
+  "uf": "PA"
+ },
+ "club:santacruz|RS": {
+  "name": "Santa Cruz / RS",
+  "uf": "RS"
+ },
+ "club:marilia|SP": {
+  "name": "Marilia",
+  "uf": "SP"
+ },
+ "club:cascavel|PR": {
+  "name": "Cascavel",
+  "uf": "PR"
+ },
+ "club:penarol|AM": {
+  "name": "Penarol / AM",
+  "uf": "AM"
+ },
+ "club:portovelho|RO": {
+  "name": "Porto Velho",
+  "uf": "RO"
+ },
+ "club:jaragua|GO": {
+  "name": "Jaraguá",
+  "uf": "GO"
+ },
+ "club:fccascavel|PR": {
+  "name": "FC Cascavel",
+  "uf": "PR"
+ },
+ "club:figueirensefutebolclubesaf|SC": {
+  "name": "Figueirense Futebol Clube S.a.f",
+  "uf": "SC"
+ },
+ "club:humaita|AC": {
+  "name": "Humaitá",
+  "uf": "AC"
+ },
+ "club:tuntum|MA": {
+  "name": "Tuntum",
+  "uf": "MA"
+ },
+ "club:gloria|RS": {
+  "name": "Gloria",
+  "uf": "RS"
+ },
+ "club:azuriz|PR": {
+  "name": "Azuriz",
+  "uf": "PR"
+ },
+ "club:botafogosp": {
+  "name": "Botafogo-SP",
+  "uf": "SP"
+ },
+ "club:saoraimundo|AM": {
+  "name": "São Raimundo / AM",
+  "uf": "AM"
+ },
+ "club:fluminense|PI": {
+  "name": "Fluminense / PI",
+  "uf": "PI"
+ },
+ "club:icasa|CE": {
+  "name": "Icasa",
+  "uf": "CE"
+ },
+ "club:sousa|PB": {
+  "name": "Sousa",
+  "uf": "PB"
+ },
+ "club:marica|RJ": {
+  "name": "Marica",
+  "uf": "RJ"
+ },
+ "club:pousoalegre|MG": {
+  "name": "Pouso Alegre",
+  "uf": "MG"
+ },
+ "club:realnoroestefc|ES": {
+  "name": "Real Noroeste F. C.",
+  "uf": "ES"
+ },
+ "club:gremioanapolis|GO": {
+  "name": "Gremio Anapolis",
+  "uf": "GO"
+ },
+ "club:trem|AP": {
+  "name": "Trem",
+  "uf": "AP"
+ },
+ "club:tunaluso|PA": {
+  "name": "Tuna Luso",
+  "uf": "PA"
+ },
+ "club:costarica|MS": {
+  "name": "Costa Rica",
+  "uf": "MS"
+ },
+ "club:portuguesa|RJ": {
+  "name": "Portuguesa / RJ",
+  "uf": "RJ"
+ },
+ "club:novaveneciafc|ES": {
+  "name": "Nova Venecia F. C.",
+  "uf": "ES"
+ },
+ "club:americafcsaf|MG": {
+  "name": "América Fc Saf / MG",
+  "uf": "MG"
+ },
+ "club:marciliodias|SC": {
+  "name": "Marcílio Dias",
+  "uf": "SC"
+ },
+ "club:falconfutebolclube|SE": {
+  "name": "Falcon Futebol Clube",
+  "uf": "SE"
+ },
+ "club:saofrancisco|AC": {
+  "name": "Sao Francisco",
+  "uf": "AC"
+ },
+ "club:ecdemocrata|MG": {
+  "name": "Ec Democrata",
+  "uf": "MG"
+ },
+ "club:realnoroestecapixabafc|ES": {
+  "name": "Real Noroeste Capixaba F. C.",
+  "uf": "ES"
+ },
+ "club:atlheticcesaf|MG": {
+  "name": "Atlhetic Ce Saf",
+  "uf": "MG"
+ },
+ "club:jacuipense|BA": {
+  "name": "Jacuipense",
+  "uf": "BA"
+ },
+ "club:camboriufutebolclube|SC": {
+  "name": "Camboriu Futebol Clube",
+  "uf": "SC"
+ },
+ "club:saobernardofc|SP": {
+  "name": "Sao Bernardo Fc",
+  "uf": "SP"
+ },
+ "club:aguiademaraba|PA": {
+  "name": "Aguia de Maraba",
+  "uf": "PA"
+ },
+ "club:maringafutebolclubesaf|PR": {
+  "name": "Maringá Futebol Clube S.a.f.",
+  "uf": "PR"
+ },
+ "club:realariquemes|RO": {
+  "name": "Real Ariquemes",
+  "uf": "RO"
+ },
+ "club:iguatu|CE": {
+  "name": "Iguatu",
+  "uf": "CE"
+ },
+ "club:mutumesporteclube|MT": {
+  "name": "Mutum Esporte Clube",
+  "uf": "MT"
+ },
+ "club:novaveneciafcsaf|ES": {
+  "name": "Nova Venecia F. C. - Saf",
+  "uf": "ES"
+ },
+ "club:manauara|AM": {
+  "name": "Manauara",
+  "uf": "AM"
+ },
+ "club:audaxrio|RJ": {
+  "name": "Audax Rio",
+  "uf": "RJ"
+ },
+ "club:independente|AP": {
+  "name": "Independente / AP",
+  "uf": "AP"
+ },
+ "club:amazonasfc|AM": {
+  "name": "Amazonas Fc",
+  "uf": "AM"
+ },
+ "club:americafcsaf|RN": {
+  "name": "America F.c. Saf / RN",
+  "uf": "RN"
+ },
+ "club:capitalfutebolclube|TO": {
+  "name": "Capital Futebol Clube",
+  "uf": "TO"
+ },
+ "club:leaodovalecianortefutebolclubesaf|PR": {
+  "name": "Leao do Vale - Cianorte Futebol Clube Saf",
+  "uf": "PR"
+ },
+ "club:athleticsaf|MG": {
+  "name": "Athletic Saf",
+  "uf": "MG"
+ },
+ "club:sampaio|RR": {
+  "name": "Sampaio",
+  "uf": "RR"
+ },
+ "club:americasaf|MG": {
+  "name": "America Saf",
+  "uf": "MG"
+ },
+ "club:petrolina|PE": {
+  "name": "Petrolina",
+  "uf": "PE"
+ },
+ "club:villanovaac|MG": {
+  "name": "Villa Nova A.c.",
+  "uf": "MG"
+ },
+ "club:portuguesasantista|SP": {
+  "name": "Portuguesa Santista",
+  "uf": "SP"
+ },
+ "club:aguasanta|SP": {
+  "name": "Agua Santa",
+  "uf": "SP"
+ },
+ "club:operarioceov|MT": {
+  "name": "Operário Ceov",
+  "uf": "MT"
+ },
+ "club:itabuna|BA": {
+  "name": "Itabuna",
+  "uf": "BA"
+ },
+ "club:olaria|RJ": {
+  "name": "Olaria",
+  "uf": "RJ"
+ },
+ "club:maranhao|MA": {
+  "name": "Maranhão",
+  "uf": "MA"
+ },
+ "club:jiparana|RO": {
+  "name": "Ji-paraná",
+  "uf": "RO"
+ },
+ "club:atleticogoianiensesaf|GO": {
+  "name": "Atlético Goianiense Saf",
+  "uf": "GO"
+ },
+ "club:gazinportovelho|RO": {
+  "name": "Gazin Porto Velho",
+  "uf": "RO"
+ },
+ "club:capital|DF": {
+  "name": "Capital",
+  "uf": "DF"
+ },
+ "club:santacruzdenatal|RN": {
+  "name": "Santa Cruz de Natal",
+  "uf": "RN"
+ },
+ "club:independencia|AC": {
+  "name": "Independência",
+  "uf": "AC"
+ },
+ "club:boavistasaf|RJ": {
+  "name": "Boavista Saf",
+  "uf": "RJ"
+ },
+ "club:riobrancofc|ES": {
+  "name": "Rio Branco F. C.",
+  "uf": "ES"
+ },
+ "club:abcfc|RN": {
+  "name": "ABC FC",
+  "uf": "RN"
+ },
+ "club:barcelonadeilheus|BA": {
+  "name": "Barcelona de Ilhéus",
+  "uf": "BA"
+ },
+ "club:ceovoperario|MT": {
+  "name": "Ceov Operário",
+  "uf": "MT"
+ },
+ "club:guarany|RS": {
+  "name": "Guarany / RS",
+  "uf": "RS"
+ },
+ "club:maracana|CE": {
+  "name": "Maracana",
+  "uf": "CE"
+ },
+ "club:uniaoatleticoclube|TO": {
+  "name": "União Atlético Clube",
+  "uf": "TO"
+ },
+ "club:concordiaatleticoclube|SC": {
+  "name": "Concordia Atletico Clube",
+  "uf": "SC"
+ },
+ "club:jequie|BA": {
+  "name": "Jequié",
+  "uf": "BA"
+ },
+ "club:oratorio|AP": {
+  "name": "Oratório",
+  "uf": "AP"
+ },
+ "club:douradosac|MS": {
+  "name": "Dourados A.c.",
+  "uf": "MS"
+ },
+ "club:barcelona|RO": {
+  "name": "Barcelona",
+  "uf": "RO"
+ },
+ "club:cse|AL": {
+  "name": "Cse",
+  "uf": "AL"
+ },
+ "club:riobrancoacsaf|ES": {
+  "name": "Rio Branco A. C. Saf",
+  "uf": "ES"
+ },
+ "club:gremionovorizontinosaf|SP": {
+  "name": "Gremio Novorizontino - Saf",
+  "uf": "SP"
+ },
+ "club:fortalezaecsaf|CE": {
+  "name": "Fortaleza Ec Saf",
+  "uf": "CE"
+ },
+ "club:botafogopbsaf|PB": {
+  "name": "Botafogo Pb Saf",
+  "uf": "PB"
+ },
+ "club:sampaiocorrea|RJ": {
+  "name": "Sampaio Correa / RJ",
+  "uf": "RJ"
+ },
+ "club:desportivaferroviaria|ES": {
+  "name": "Desportiva Ferroviária",
+  "uf": "ES"
+ },
+ "club:pantanalsaf|MS": {
+  "name": "Pantanal Saf",
+  "uf": "MS"
+ },
+ "club:americadepropria|SE": {
+  "name": "América de Propriá",
+  "uf": "SE"
+ },
+ "club:tirol|CE": {
+  "name": "Tirol",
+  "uf": "CE"
+ },
+ "club:santacatarinaclube|SC": {
+  "name": "Santa Catarina Clube",
+  "uf": "SC"
+ },
+ "club:iape|MA": {
+  "name": "Iape",
+  "uf": "MA"
+ },
+ "club:portosportclub|BA": {
+  "name": "Porto Sport Club",
+  "uf": "BA"
+ },
+ "club:serrabrancaesporteclube|PB": {
+  "name": "Serra Branca Esporte Clube",
+  "uf": "PB"
+ },
+ "club:maguary|PE": {
+  "name": "Maguary",
+  "uf": "PE"
+ },
+ "club:laguna|RN": {
+  "name": "Laguna",
+  "uf": "RN"
+ },
+ "club:ivinhemafutebolclube|MS": {
+  "name": "Ivinhema Futebol Clube",
+  "uf": "MS"
+ },
+ "club:bare|RR": {
+  "name": "Bare",
+  "uf": "RR"
+ },
+ "club:monteroraima|RR": {
+  "name": "Monte Roraima",
+  "uf": "RR"
+ },
+ "club:guaporefc|RO": {
+  "name": "Guaporé F.c.",
+  "uf": "RO"
+ },
+ "club:araguainafuteboleregatas|TO": {
+  "name": "Araguaina Futebol E Regatas",
+  "uf": "TO"
+ },
+ "club:primaverasaf|SP": {
+  "name": "Primavera Saf",
+  "uf": "SP"
+ },
+ "club:betimfutebol|MG": {
+  "name": "Betim Futebol",
+  "uf": "MG"
+ },
+ "club:piaui|PI": {
+  "name": "Piauí",
+  "uf": "PI"
+ },
+ "club:primaveraatleticoclube|MT": {
+  "name": "Primavera Atlético Clube",
+  "uf": "MT"
+ },
+ "club:vascodagama|AC": {
+  "name": "Vasco da Gama",
+  "uf": "AC"
+ },
+ "club:veloclube|SP": {
+  "name": "Velo Clube",
+  "uf": "SP"
+ },
+ "club:maringafcsaf|PR": {
+  "name": "Maringá FC SAF",
+  "uf": "PR"
+ },
+ "club:leaodovalecianorte|PR": {
+  "name": "Leão do Vale - Cianorte",
+  "uf": "PR"
+ },
+ "club:ceilandiasaf|DF": {
+  "name": "Ceilândia Saf",
+  "uf": "DF"
+ },
+ "club:saobernardo|SP": {
+  "name": "Sao Bernardo",
+  "uf": "SP"
+ },
+ "club:atleticodealagoinhas|BA": {
+  "name": "Atlético de Alagoinhas",
+  "uf": "BA"
+ },
+ "club:guaranyfc|RS": {
+  "name": "Guarany FC",
+  "uf": "RS"
+ },
+ "club:uberlandiasaf|MG": {
+  "name": "Uberlândia Saf",
+  "uf": "MG"
+ },
+ "club:londrinasaf|PR": {
+  "name": "Londrina SAF",
+  "uf": "PR"
+ },
+ "club:penedense|AL": {
+  "name": "Penedense",
+  "uf": "AL"
+ },
+ "club:amazonassaf|AM": {
+  "name": "Amazonas Saf",
+  "uf": "AM"
+ },
+ "club:portuguesasaf|SP": {
+  "name": "Portuguesa Saf",
+  "uf": "SP"
+ },
+ "club:athleticclub|MG": {
+  "name": "Athletic Club",
+  "uf": "MG"
+ },
+ "club:novaiguacusaf|RJ": {
+  "name": "Nova Iguaçu Saf",
+  "uf": "RJ"
+ },
+ "club:lagartofc|SE": {
+  "name": "Lagarto F.c.",
+  "uf": "SE"
+ },
+ "club:portovitoriafc|ES": {
+  "name": "Porto Vitória F. C.",
+  "uf": "ES"
+ },
+ "club:sportrecife|PE": {
+  "name": "Sport Recife",
+  "uf": "PE"
+ },
+ "club:confiancasaf|SE": {
+  "name": "Confiança S.A.F.",
+  "uf": "SE"
+ },
+ "club:barrafutebolclube|SC": {
+  "name": "Barra Futebol Clube",
+  "uf": "SC"
+ },
+ "club:thestrongest": {
+  "name": "The Strongest",
+  "uf": null
+ },
+ "club:trujillanosven": {
+  "name": "Trujillanos (VEN)",
+  "uf": null
+ },
+ "club:riverplate": {
+  "name": "River Plate",
+  "uf": null
+ },
+ "club:riverplateuru": {
+  "name": "River Plate-URU",
+  "uf": null
+ },
+ "club:rosariocentral": {
+  "name": "Rosario Central",
+  "uf": null
+ },
+ "club:racingclub": {
+  "name": "Racing Club",
+  "uf": null
+ },
+ "club:bolivar": {
+  "name": "Bolívar",
+  "uf": null
+ },
+ "club:deportivocali": {
+  "name": "Deportivo Cali",
+  "uf": null
+ },
+ "club:bocajuniors": {
+  "name": "Boca Juniors",
+  "uf": null
+ },
+ "club:sportingcristal": {
+  "name": "Sporting Cristal",
+  "uf": null
+ },
+ "club:huracan": {
+  "name": "Huracán",
+  "uf": null
+ },
+ "club:atleticonacional": {
+  "name": "Atlético Nacional",
+  "uf": null
+ },
+ "club:melgar": {
+  "name": "Melgar",
+  "uf": null
+ },
+ "club:independientedelvalle": {
+  "name": "Independiente del Valle",
+  "uf": null
+ },
+ "club:colocolo": {
+  "name": "Colo-Colo",
+  "uf": null
+ },
+ "club:toluca": {
+  "name": "Toluca",
+  "uf": null
+ },
+ "club:ldu": {
+  "name": "LDU",
+  "uf": null
+ },
+ "club:sanlorenzo": {
+  "name": "San Lorenzo",
+  "uf": null
+ },
+ "club:deportivotachira": {
+  "name": "Deportivo Táchira",
+  "uf": null
+ },
+ "club:olimpiapar": {
+  "name": "Olimpia-PAR",
+  "uf": null
+ },
+ "club:pumas": {
+  "name": "Pumas",
+  "uf": null
+ },
+ "club:emelec": {
+  "name": "Emelec",
+  "uf": null
+ },
+ "club:indsantafe": {
+  "name": "Ind. Santa Fe",
+  "uf": null
+ },
+ "club:cerroporteno": {
+  "name": "Cerro Porteño",
+  "uf": null
+ },
+ "club:cobresal": {
+  "name": "Cobresal",
+  "uf": null
+ },
+ "club:botafogo": {
+  "name": "Botafogo",
+  "uf": null
+ },
+ "club:estudiantes": {
+  "name": "Estudiantes",
+  "uf": null
+ },
+ "club:barcelonaequ": {
+  "name": "Barcelona-EQU",
+  "uf": null
+ },
+ "club:independientemedellin": {
+  "name": "Independiente Medellín",
+  "uf": null
+ },
+ "club:universidadcatolica": {
+  "name": "Universidad Católica",
+  "uf": null
+ },
+ "club:jorgewilstermann": {
+  "name": "Jorge Wilstermann",
+  "uf": null
+ },
+ "club:atleticotucuman": {
+  "name": "Atlético Tucumán",
+  "uf": null
+ },
+ "club:godoycruz": {
+  "name": "Godoy Cruz",
+  "uf": null
+ },
+ "club:sportboys": {
+  "name": "Sport Boys",
+  "uf": null
+ },
+ "club:libertad": {
+  "name": "Libertad",
+  "uf": null
+ },
+ "club:zulia": {
+  "name": "Zulia",
+  "uf": null
+ },
+ "club:lanus": {
+  "name": "Lanús",
+  "uf": null
+ },
+ "club:deportesiquique": {
+  "name": "Deportes Iquique",
+  "uf": null
+ },
+ "club:guaranipar": {
+  "name": "Guaraní (PAR)",
+  "uf": null
+ },
+ "club:zamora": {
+  "name": "Zamora",
+  "uf": null
+ },
+ "club:monagas": {
+  "name": "Monagas",
+  "uf": null
+ },
+ "club:defensorsporting": {
+  "name": "Defensor Sporting",
+  "uf": null
+ },
+ "club:delfinequ": {
+  "name": "Delfín-EQU",
+  "uf": null
+ },
+ "club:universidaddechile": {
+  "name": "Universidad de Chile",
+  "uf": null
+ },
+ "club:realgarcilaso": {
+  "name": "Real Garcilaso",
+  "uf": null
+ },
+ "club:millonarios": {
+  "name": "Millonarios",
+  "uf": null
+ },
+ "club:deportivolara": {
+  "name": "Deportivo Lara",
+  "uf": null
+ },
+ "club:independiente": {
+  "name": "Independiente",
+  "uf": null
+ },
+ "club:alianzalima": {
+  "name": "Alianza Lima",
+  "uf": null
+ },
+ "club:juniordebarranquilla": {
+  "name": "Junior de Barranquilla",
+  "uf": null
+ },
+ "club:palestino": {
+  "name": "Palestino",
+  "uf": null
+ },
+ "club:universidaddeconcepcion": {
+  "name": "Universidad de Concepción",
+  "uf": null
+ },
+ "club:sanjose": {
+  "name": "San José",
+  "uf": null
+ },
+ "club:deportestolima": {
+  "name": "Deportes Tolima",
+  "uf": null
+ },
+ "club:athletico": {
+  "name": "Athletico",
+  "uf": null
+ },
+ "club:tigre": {
+  "name": "Tigre",
+  "uf": null
+ },
+ "club:binacional": {
+  "name": "Binacional",
+  "uf": null
+ },
+ "club:americadecali": {
+  "name": "América de Cali",
+  "uf": null
+ },
+ "club:estudiantesdemerida": {
+  "name": "Estudiantes de Mérida",
+  "uf": null
+ },
+ "club:nacionaluru": {
+  "name": "Nacional-URU",
+  "uf": null
+ },
+ "club:defensayjusticia": {
+  "name": "Defensa y Justicia",
+  "uf": null
+ },
+ "club:delfin": {
+  "name": "Delfín",
+  "uf": null
+ },
+ "club:libertadpar": {
+  "name": "Libertad-PAR",
+  "uf": null
+ },
+ "club:caracas": {
+  "name": "Caracas",
+  "uf": null
+ },
+ "club:universitarioper": {
+  "name": "Universitario-PER",
+  "uf": null
+ },
+ "club:alwaysready": {
+  "name": "Always Ready",
+  "uf": null
+ },
+ "club:rentistas": {
+  "name": "Rentistas ",
+  "uf": null
+ },
+ "club:argentinosjuniors": {
+  "name": "Argentinos Juniors",
+  "uf": null
+ },
+ "club:velezsarsfield": {
+  "name": "Vélez Sarsfield",
+  "uf": null
+ },
+ "club:unionlacalera": {
+  "name": "Unión La Calera",
+  "uf": null
+ },
+ "club:laguaira": {
+  "name": "La Guaira",
+  "uf": null
+ },
+ "club:boavistasc": {
+  "name": "Boavista SC",
+  "uf": null
+ },
+ "club:uberlandia": {
+  "name": "Uberlandia",
+  "uf": null
+ },
+ "club:uniaotrabalhadores": {
+  "name": "Uniao Trabalhadores",
+  "uf": null
+ },
+ "club:democratagv": {
+  "name": "Democrata GV",
+  "uf": null
+ },
+ "club:cap": {
+  "name": "CAP",
+  "uf": null
+ },
+ "club:uniaors": {
+  "name": "União RS",
+  "uf": null
+ },
+ "club:guaranydebage": {
+  "name": "Guarany de Bagé",
+  "uf": null
+ },
+ "club:atleticotorque": {
+  "name": "Atletico Torque",
+  "uf": null
+ },
+ "club:barcelonasc": {
+  "name": "Barcelona SC",
+  "uf": null
+ },
+ "club:cesarvallejo": {
+  "name": "Cesar Vallejo",
+  "uf": null
+ },
+ "club:olimpia": {
+  "name": "Olimpia",
+  "uf": null
+ },
+ "club:evertondevina": {
+  "name": "Everton de Vina",
+  "uf": null
+ },
+ "club:monagassc": {
+  "name": "Monagas SC",
+  "uf": null
+ },
+ "club:plazacolonia": {
+  "name": "Plaza Colonia",
+  "uf": null
+ },
+ "club:clubguarani": {
+  "name": "Club Guarani",
+  "uf": null
+ },
+ "club:aitaliano": {
+  "name": "A. Italiano",
+  "uf": null
+ },
+ "club:estudianteslp": {
+  "name": "Estudiantes L.P.",
+  "uf": null
+ },
+ "club:universitario": {
+  "name": "Universitario",
+  "uf": null
+ },
+ "club:royalpari": {
+  "name": "Royal Pari",
+  "uf": null
+ },
+ "club:orientepetrolero": {
+  "name": "Oriente Petrolero",
+  "uf": null
+ },
+ "club:estudiantesdemeridafc": {
+  "name": "Estudiantes de Merida FC",
+  "uf": null
+ },
+ "club:metropolitanosfc": {
+  "name": "Metropolitanos FC",
+  "uf": null
+ },
+ "club:nublense": {
+  "name": "Nublense",
+  "uf": null
+ },
+ "club:cienciano": {
+  "name": "Cienciano",
+  "uf": null
+ },
+ "club:fbcmelgar": {
+  "name": "FBC Melgar",
+  "uf": null
+ },
+ "club:soldeamerica": {
+  "name": "SOL DE America",
+  "uf": null
+ },
+ "club:generalcaballero": {
+  "name": "General Caballero",
+  "uf": null
+ },
+ "club:liverpoolmontevideo": {
+  "name": "Liverpool Montevideo",
+  "uf": null
+ },
+ "club:cariverplate": {
+  "name": "CA River Plate",
+  "uf": null
+ },
+ "club:mushucrunasc": {
+  "name": "Mushuc Runa SC",
+  "uf": null
+ },
+ "club:ldudequito": {
+  "name": "LDU de Quito",
+  "uf": null
+ },
+ "club:ayacuchofc": {
+  "name": "Ayacucho FC",
+  "uf": null
+ },
+ "club:unionespanola": {
+  "name": "Union Espanola",
+  "uf": null
+ },
+ "club:antofagasta": {
+  "name": "Antofagasta",
+  "uf": null
+ },
+ "club:nacionalasuncion": {
+  "name": "Nacional Asuncion",
+  "uf": null
+ },
+ "club:guairenafc": {
+  "name": "Guairena FC",
+  "uf": null
+ },
+ "club:cdhermanoscolmenarez": {
+  "name": "CD Hermanos Colmenarez",
+  "uf": null
+ },
+ "club:deportivolaguaira": {
+  "name": "Deportivo La Guaira",
+  "uf": null
+ },
+ "club:guabira": {
+  "name": "Guabirá",
+  "uf": null
+ },
+ "club:internacionaldebogota": {
+  "name": "Internacional de Bogota",
+  "uf": null
+ },
+ "club:junior": {
+  "name": "Junior",
+  "uf": null
+ },
+ "club:delfinsc": {
+  "name": "Delfin SC",
+  "uf": null
+ },
+ "club:9deoctubre": {
+  "name": "9 de Octubre",
+  "uf": null
+ },
+ "club:wanderers": {
+  "name": "Wanderers",
+  "uf": null
+ },
+ "club:cerrolargo": {
+  "name": "Cerro Largo",
+  "uf": null
+ },
+ "club:caracasfc": {
+  "name": "Caracas FC",
+  "uf": null
+ },
+ "club:colonsantafe": {
+  "name": "Colon Santa Fe",
+  "uf": null
+ },
+ "club:penarol": {
+  "name": "Penarol",
+  "uf": null
+ },
+ "club:banfield": {
+  "name": "Banfield",
+  "uf": null
+ },
+ "club:clubnacional": {
+  "name": "Club Nacional",
+  "uf": null
+ },
+ "club:tallerescordoba": {
+  "name": "Talleres Cordoba",
+  "uf": null
+ },
+ "club:ucatolica": {
+  "name": "U. Catolica",
+  "uf": null
+ },
+ "club:deportivotachirafc": {
+  "name": "Deportivo Tachira FC",
+  "uf": null
+ },
+ "club:independientepetrolero": {
+  "name": "Independiente Petrolero",
+  "uf": null
+ },
+ "club:unionsantafe": {
+  "name": "Union Santa Fe",
+  "uf": null
+ },
+ "club:libertadasuncion": {
+  "name": "Libertad Asuncion",
+  "uf": null
+ },
+ "club:portuguesa": {
+  "name": "Portuguesa",
+  "uf": null
+ },
+ "club:democratasl": {
+  "name": "Democrata SL",
+  "uf": null
+ },
+ "club:ipatinga": {
+  "name": "Ipatinga",
+  "uf": null
+ },
+ "club:sporthuancayo": {
+  "name": "Sport Huancayo",
+  "uf": null
+ },
+ "club:nacionalpotosi": {
+  "name": "Nacional Potosí",
+  "uf": null
+ },
+ "club:elnacional": {
+  "name": "El Nacional",
+  "uf": null
+ },
+ "club:bostonriver": {
+  "name": "Boston River",
+  "uf": null
+ },
+ "club:zamorafc": {
+  "name": "Zamora FC",
+  "uf": null
+ },
+ "club:curicounido": {
+  "name": "Curico Unido",
+  "uf": null
+ },
+ "club:carabobofc": {
+  "name": "Carabobo FC",
+  "uf": null
+ },
+ "club:magallanes": {
+  "name": "Magallanes",
+  "uf": null
+ },
+ "club:deportivomaldonado": {
+  "name": "Deportivo Maldonado",
+  "uf": null
+ },
+ "club:tacuary": {
+  "name": "Tacuary",
+  "uf": null
+ },
+ "club:puertocabello": {
+  "name": "Puerto Cabello",
+  "uf": null
+ },
+ "club:sportivoameliano": {
+  "name": "Sportivo Ameliano",
+  "uf": null
+ },
+ "club:danubio": {
+  "name": "Danubio",
+  "uf": null
+ },
+ "club:aguilasdoradas": {
+  "name": "Águilas Doradas",
+  "uf": null
+ },
+ "club:santafe": {
+  "name": "Santa Fe",
+  "uf": null
+ },
+ "club:deportivobinacional": {
+  "name": "Deportivo Binacional",
+  "uf": null
+ },
+ "club:blooming": {
+  "name": "Blooming",
+  "uf": null
+ },
+ "club:atleticopalmaflor": {
+  "name": "Atlético Palmaflor",
+  "uf": null
+ },
+ "club:deportivocuenca": {
+  "name": "Deportivo Cuenca",
+  "uf": null
+ },
+ "club:argentinosjrs": {
+  "name": "Argentinos JRS",
+  "uf": null
+ },
+ "club:newellsoldboys": {
+  "name": "Newells Old Boys",
+  "uf": null
+ },
+ "club:patronato": {
+  "name": "Patronato",
+  "uf": null
+ },
+ "club:aucas": {
+  "name": "Aucas",
+  "uf": null
+ },
+ "club:deportivopereira": {
+  "name": "Deportivo Pereira",
+  "uf": null
+ },
+ "club:gimnasialp": {
+  "name": "Gimnasia L.P.",
+  "uf": null
+ },
+ "club:itabirito": {
+  "name": "Itabirito",
+  "uf": null
+ },
+ "club:aurora": {
+  "name": "Aurora",
+  "uf": null
+ },
+ "club:portuguesafc": {
+  "name": "Portuguesa FC",
+  "uf": null
+ },
+ "club:sportivotrinidense": {
+  "name": "Sportivo Trinidense",
+  "uf": null
+ },
+ "club:realtomayapo": {
+  "name": "Real Tomayapo",
+  "uf": null
+ },
+ "club:coquimbounido": {
+  "name": "Coquimbo Unido",
+  "uf": null
+ },
+ "club:deportivogarcilaso": {
+  "name": "Deportivo Garcilaso",
+  "uf": null
+ },
+ "club:adt": {
+  "name": "ADT",
+  "uf": null
+ },
+ "club:universitariodevinto": {
+  "name": "Universitario de Vinto",
+  "uf": null
+ },
+ "club:alianzavalledupar": {
+  "name": "Alianza Valledupar",
+  "uf": null
+ },
+ "club:sportivoluqueno": {
+  "name": "Sportivo Luqueno",
+  "uf": null
+ },
+ "club:tecnicouniversitario": {
+  "name": "Tecnico Universitario",
+  "uf": null
+ },
+ "club:racingmontevideo": {
+  "name": "Racing Montevideo",
+  "uf": null
+ },
+ "club:rayozuliano": {
+  "name": "Rayo Zuliano",
+  "uf": null
+ },
+ "club:belgranocordoba": {
+  "name": "Belgrano Cordoba",
+  "uf": null
+ },
+ "club:huachipato": {
+  "name": "Huachipato",
+  "uf": null
+ }
+}

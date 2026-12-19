@@ -1,0 +1,20 @@
+{
+ "executado_em": "2026-12-19T14:02:08+00:00",
+ "ano": 2026,
+ "canario": [
+  {
+   "id": "cbf-2026-310",
+   "erro": false
+  },
+  {
+   "id": "cbf-2026-304",
+   "erro": false
+  }
+ ],
+ "novas": [],
+ "erros": [
+  "canário cbf-2026-310: URLError: <urlopen error timed out>",
+  "canário cbf-2026-304: URLError: <urlopen error timed out>"
+ ],
+ "resultado": "CANCELADO: o teste com súmulas já conhecidas não bateu. Nada foi alterado."
+}

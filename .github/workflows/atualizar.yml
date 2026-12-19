@@ -1,0 +1,76 @@
+name: Atualizar Radar dos Técnicos
+
+# Roda todo dia às 7h de Brasília (10h UTC) e também pode ser disparado à mão
+# em Actions > "Atualizar Radar dos Técnicos" > Run workflow.
+on:
+  schedule:
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/manual/**"
+      - "pipeline/**"
+      - "site/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-radar
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependência (leitor de PDF)
+        run: pip install --quiet pypdf==5.1.0
+
+      - name: Coletar jogos novos (súmulas CBF, com teste de segurança)
+        continue-on-error: true
+        run: python pipeline/coletar_cbf.py --max 60
+
+      - name: Completar técnicos 2022–2024 (API-Football, plano gratuito)
+        continue-on-error: true
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python pipeline/api_tecnicos.py --max-req 80
+
+      - name: Reconstruir base e site
+        run: python pipeline/build.py
+
+      - name: Verificações automáticas (se falhar, nada é publicado)
+        run: python pipeline/testes.py
+
+      - name: Resumo da execução
+        if: always()
+        run: |
+          {
+            echo "## Radar dos Técnicos"
+            cat relatorios/resumo.md 2>/dev/null || true
+            echo
+            echo "### Coleta CBF"
+            echo '```json'
+            cat data/coleta/ultima_coleta_cbf.json 2>/dev/null | head -60 || echo "sem relatório"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publicar se algo mudou
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add index.html data/coleta data/gerado relatorios
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git commit -m "Atualização automática $(date -u +%Y-%m-%d)"
+            git push
+          fi

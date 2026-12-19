@@ -26,6 +26,7 @@ ALVOS = ("brazil", "brasil", "serie a", "série a", "serie b", "copa do brasil",
 ANOS = ("2016", "2019", "2022", "2024", "2025", "2026")
 MAX_REQ = 150
 
+NOMES_PLANO = []
 TOKEN = os.environ.get("SPORTMONKS_TOKEN", "")
 req_feitas = 0
 
@@ -72,10 +73,12 @@ def paginas(caminho, max_paginas=5, **params):
 
 
 def ligas_do_plano():
-    ligas, erro = paginas("my/leagues", max_paginas=4)
+    ligas, erro = paginas("my/leagues", max_paginas=4, include="country")
     if erro or not ligas:
         ligas, erro = paginas("football/leagues", max_paginas=10, include="country")
     out = []
+    global NOMES_PLANO
+    NOMES_PLANO = sorted({f"{l.get('name')} ({(l.get('country') or {}).get('name') or l.get('country_id')})" for l in ligas})
     for l in ligas:
         pais = ((l.get("country") or {}).get("name") or "")
         nome = l.get("name") or ""
@@ -116,6 +119,7 @@ def main():
     linhas.append(f"Ligas visíveis no plano: {total}. Relevantes para o Radar: {len(ligas)}.")
     if erro:
         linhas.append(f"Aviso ao listar ligas: {erro}")
+    linhas.append("Ligas do plano: " + "; ".join(NOMES_PLANO))
     linhas += ["", "| Competição | Temporada | Jogos na amostra | Técnico dos 2 lados | Escalação | xG | Obs. |",
                "|---|---|---|---|---|---|---|"]
     for l in ligas:
